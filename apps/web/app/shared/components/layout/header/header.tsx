@@ -10,7 +10,7 @@ export default function Header() {
       <Navbar bg="black" data-bs-theme="dark" expand="lg">
         <Container>
           <Navbar.Brand as={Link} to="/" className="fs-4">
-            Izen
+            Giant
           </Navbar.Brand>
           <Navbar.Toggle aria-controls="header-responsive-navbar" />
           <Navbar.Collapse id="header-responsive-navbar">

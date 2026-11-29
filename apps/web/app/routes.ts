@@ -11,4 +11,5 @@ export default [
   ]),
   layout('routes/_user/layout.tsx', [index('routes/_user/home.tsx')]),
   route('logout', 'routes/_api/logout.ts'),
+  route('refresh', 'routes/_api/refresh.ts'),
 ] satisfies RouteConfig;
