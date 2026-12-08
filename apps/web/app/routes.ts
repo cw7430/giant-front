@@ -13,6 +13,11 @@ export default [
   ]),
   layout('routes/_user/layout.tsx', [
     index('routes/_user/home.tsx'),
+    layout('routes/_user/hr/_list/layout.tsx', [
+      route('hr/profiles', 'routes/_user/hr/_list/profiles.tsx'),
+      route('hr/attendance', 'routes/_user/hr/_list/attendance.tsx'),
+      route('hr/payroll', 'routes/_user/hr/_list/payroll.tsx'),
+    ]),
     layout('routes/_user/inventory/_list/layout.tsx', [
       route('inventory/stock', 'routes/_user/inventory/_list/stock.tsx'),
       route('inventory/products', 'routes/_user/inventory/_list/products.tsx'),
