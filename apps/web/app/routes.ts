@@ -26,6 +26,7 @@ export default [
         'routes/_user/inventory/_list/movements.tsx',
       ),
     ]),
+    route('hr/profiles/:id', 'routes/_user/hr/_detail/profiles.tsx'),
     layout('routes/_user/sales/_list/layout.tsx', [
       route('sales/payments', 'routes/_user/sales/_list/payments.tsx'),
       route('sales/records', 'routes/_user/sales/_list/records.tsx'),

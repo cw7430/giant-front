@@ -65,7 +65,7 @@ export default function Login() {
       >
         <div className="text-center pb-2 card-body">
           <div className="card-title h5">로그인</div>
-          <div className="card-subtitle h6 text-muted">Izen</div>
+          <div className="card-subtitle h6 text-muted">Giant</div>
         </div>
         <div className="text-start pb-2 card-body">
           <LoginForm />

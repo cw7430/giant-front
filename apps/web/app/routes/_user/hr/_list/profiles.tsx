@@ -10,9 +10,9 @@ import {
   Unauthorized,
 } from '~/shared/components/layout/errors';
 import { ErpTeb } from '~/shared/components/ui/teb';
-import { ProfilesTable } from '~/features/hr/profiles/components/list';
+import { ProfilesTable } from '~/features/hr/profiles/components/views/list';
 import { type SortOrder } from '~/shared/schemas';
-import { type ProfileSortPath as SortPath } from '~/features/hr/profiles/schemas';
+import { type ProfileSortPath } from '~/features/hr/profiles/schemas';
 
 export const loader = async ({ request }: Route.LoaderArgs) => {
   const { searchParams } = new URL(request.url);
@@ -26,7 +26,7 @@ export const loader = async ({ request }: Route.LoaderArgs) => {
     page: Number.isInteger(page) && page > 0 ? page : 1,
     sortPath: (['POSITION', 'DEPARTMENT'].includes(rawSortPath ?? '')
       ? rawSortPath
-      : 'EMPLOYEE') as SortPath,
+      : 'EMPLOYEE') as ProfileSortPath,
     sortOrder: (rawSortOrder === 'DESC' ? 'DESC' : 'ASC') as SortOrder,
     size: 5,
     blockSize: 5,
